@@ -1,0 +1,66 @@
+
+# Core
+langchain
+langchain-core
+langchain-community
+langchain-classic
+langchain-text-splitters
+
+# LLM Providers
+langchain-google-genai
+langchain-groq
+langchain-mistralai
+langchain-huggingface
+
+# Embeddings
+sentence-transformers
+huggingface-hub
+transformers
+torch
+
+# Vector Databases
+faiss-cpu
+chromadb
+
+# Document Loaders
+pypdf
+pymupdf
+python-docx
+unstructured
+beautifulsoup4
+pandas
+openpyxl
+
+# Document Processing
+nltk
+spacy
+tiktoken
+
+# Retrieval & Search
+rank-bm25
+duckduckgo-search
+
+# RAG & API Development
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+
+# Frontend
+streamlit
+gradio
+
+# Evaluation
+ragas
+datasets
+scikit-learn
+
+# Utilities
+numpy
+requests
+httpx
+tqdm
+loguru
+jupyter
+ipykernel
