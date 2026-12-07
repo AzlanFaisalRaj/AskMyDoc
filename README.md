@@ -44,7 +44,7 @@ AskMyDoc/
 1. Clone the repo and create a virtual environment:
 
 ```bash
-git clone <your-repo-url>
+git clone (https://github.com/AzlanFaisalRaj/AskMyDoc.git)
 cd AskMyDoc
 python -m venv venv
 ```
